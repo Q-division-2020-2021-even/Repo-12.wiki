@@ -21,6 +21,10 @@ Note
 
 
 
+
+
+
+
 Task D: Combine Constraints for user 01 and user 02 
 
 
@@ -37,6 +41,8 @@ Note
 1.Common and unique items will directly be added to problem definition
 
 2.For contradictory items, discuss with your mentor regarding which one to select
+
+
 
 
 
@@ -74,14 +80,14 @@ Note
 
 Begin with Design a system for <Add the users>
 
-Design a ROPE WALKING BOT to satisfy the following requirements of objectives,constraints and functions.
+**Design a ROPE WALKING BOT to satisfy the following requirements of objectives, constraints and functions.**
 
-Bot must run at constant speed, the bot should be made of transparent glass,Bot must be stable in all conditions,It must be user friendly,The parts must be good in working and easily replaceable,GPS system in the bot,The bot must be controllable by the user's remote as well as bluetooth,The bot must be detachable,Bot must have alerting systems.
+**Bot must run at constant speed, the bot should be made of transparent glass ,Bot must be stable in all conditions, It must be user friendly, The parts must be good in working and easily replaceable, GPS system in the bot, The bot must be controllable by the user's remote as well as bluetooth, The bot must be detachable, Bot must have alerting systems.**
 
-System has to work upto 3 hrs,Rope  is of  5 -10 cm in diameter, 2feet long , 2feet wide, 4 feet long.,Bot must be able to carry upto 500grams,Budget must be within 3000.
+**System has to work upto 3hrs,Rope  is of  5 -10 cm in diameter, 2feet long , 2feet wide, 4 feet long., Bot must be able to carry upto 500grams,Budget must be within 3000.**
 
 
-The bot must leave the load and return to the initial position,It must alert the user when there is any obstruction in the rope,Bot must indicate after the work is done,Bot must be user friendly, Bot must move forward, Bot must move backward,Bot must travel upto 500m,Bot must work indoor and outdoor.
+**The bot must leave the load and return to the initial position, It must alert the user when there is any obstruction in the rope, Bot must indicate after the work is done, Bot must be user friendly, Bot must move forward, Bot must move backward, Bot must travel upto 500m,Bot must work indoor and outdoor.**
 
 
 
