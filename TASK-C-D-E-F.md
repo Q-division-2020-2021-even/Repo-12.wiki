@@ -77,14 +77,14 @@ Note
 
 Begin with Design a system for <Add the users>
 
-Design a ROPE WALKING BOT to satisfy the following requirements of objectives,constraints and functions.
+****Design a ROPE WALKING BOT to satisfy the following requirements of objectives, constraints and functions.****
 
-Bot must run at constant speed, made up of transparent material, it must be stable, user friendly. Parts are easily replaceable, follow users input and controlled by wireless device.Bot is detachable and work indoor as well as outdoor.  
+****Bot must run at constant speed, made up of transparent material, it must be stable, user friendly. Parts are easily replaceable, follow users input and controlled by wireless device. Bot is detachable and work indoor as well as outdoor.  ****
 
-System has to work upto 3 hrs, length of the rope is upto 10 m , 2feet long , 2feet wide, 4 feet long. dimensions, Bot can  able to carry load  upto 500grams,Budget must be within 3000 , bot must travel upto 300m .
+****System has to work upto 3 hrs, length of the rope is upto 10 m , 2feet long , 2feet wide, 4 feet long. dimensions, Bot can  able to carry load  upto 500grams,Budget must be within 3000 , bot must travel upto 300m .****
 
 
-The main functions of bot are it should walk on the rope along with some load, return to initial position as per users input, it will alert the user if there is any obstruction in the rope. Bot will indicate after reaching the destination, bot will move forward and backward .
+****The main functions of bot are it should walk on the rope along with some load, return to initial position as per users input, it will alert the user if there is any obstruction in the rope. Bot will indicate after reaching the destination, bot will move forward and backward .****
 
 
 
