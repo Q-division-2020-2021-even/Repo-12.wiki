@@ -6,13 +6,13 @@ Frame questions and get answers for user 01: CHIRAG  DARSHAN.
 |2. Do you want the bot to be foldable?|The bot should be foldable in nature .|O| | |
 |3.What is the next step after carrying the load to destiny?|The bot must leave the load and return to the initial position.| | |F|
 |4. How must be the Performance of the bot ?|Bot should run at constant speed| O| | |
-|5.How strong should be your bot ?|Bot should be made  using transparent glass . | O| | |
+|5.How strong should be your bot ?|Bot should be made  using transparent material. | O| | |
 |6.What should be the thickness of the rope?|It is 5 -10 cm in diameter. | | C | |
 |7.Any sensor based mechanism to check the path?|It must alert the user when there is any obstruction in the rope| | |F|
 |8.what is the message after the work is done?|It must indicate  after it is done with the work.| | | F |
-|9.How should be your bot according to the environment?|It should be stable to work in all conditions.| O| | |
-|10..What kind of loads would you like to apply?| Upto to 500 gms. | | C | |
-|11.How long must the bot work a day?|Bot must work upto 3 hours a day.| | C | |
+|9.How should be your bot according to the environment?|It should be stable .| O| | |
+|10.What kind of loads would you like to apply?| Up to to 500 grams. | | C | |
+|11.How long must the bot work a day?|Bot must work up to 3 hours a day.| | C | |
 |12.How should  be bot ?|It must be user friendly .| | | F |
 
 Pick the answers for Objectives from the table 1 and add them here. 
@@ -22,8 +22,8 @@ Pick the answers for Objectives from the table 1 and add them here.
 |O1.|The parts must be good in working and easily replaceable.| | | | |
 |O2.|The bot should be foldable in nature.| | | | |
 |O3.|The bot should run at constant speed.| | | | |
-|O4.|The bot should be made of transparent glass.| | | | |
-|O5.|It should be stable to work in all conditions .| | | | |
+|O4.|The bot should be made of transparent material.| | | | |
+|O5.|It should be stable  .| | | | |
 
 C1- Objective capture what the design should be
 
@@ -40,8 +40,8 @@ Constraints(Pick answers marked with C)
 |NUMBER| Objectives (Pick answers marked with O) |B1|B2|B3|
 |------|-----------------------------------------|---|--|--|
 |1.|Rope should be of 5-10 cm of diameter.| | | |
-|2.|Load upto 500 grams.| | | |
-|3.|Bot must work upto 3 hours a day.| | | |
+|2.|Load up to 500 grams.| | | |
+|3.|Bot must work up to 3 hours a day.| | | |
 
 B1- Constraint is expressed in terms of a specific numerical value or checklist (yes/no choice).
 
