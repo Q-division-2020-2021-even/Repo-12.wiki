@@ -5,23 +5,22 @@ Frame questions and get answers for user 02_PRUTHVIRAJ  CHIRAG
 |1.How should be the movement of the bot?| The bot must move forward| | | F|
 |2.What must be the budget of your bot?| Cost less than 3000.|  | C | |                                 
 |3.Will the bot be used indoors or outdoors?|In both the conditions .| | F| |
-|4.Does your bot require any alerting systems?|Bot must have alerting systems.|O| | |
-|5. How much distance should bot must travel?|It must travel upto 500 m.| | F| |
+|4.Does your bot require any alerting systems?|Bot must have alerting systems. |O| | |
+|5. How much distance should bot must travel?|It must travel up to 500 m.| | F| |
 |6.  What must be the weight of the bot ?|The bot must be within 2 kg.| | |C|
-|7.How should your bot work?|The bot must be controllable by the user's remote as well as bluetooth.|O| | |
-|8.Do you want bot to be fixed or detachable?|The bot must be detachable.|O| | |
+|7.How should your bot work?|The bot must be controllable by the user's remote. |O| | |
+|8.Do you want bot to be fixed or detachable?|The bot must be detachable .|O| | |
 |9.What should be the dimensions of the bot?|2feet long , 2feet wide, 4 feet long.| | |C|
-|10.Would you like to install a GPS system in the bot ?.Do you want a display facility?|Want those systems .|O| | |
-|11.Do you want the bot to move backward?|Yes , it must be able to move backward| |F| |
+|10.Do you want the bot to move backward?|Yes , it must be able to move backward| |F| |
 
 
 Pick the answers for Objectives from the table 1 and add them here.
-|Number|Objectives (Pick answers marked with O)|C1|C2|C3|C4|
+|Number| Objectives (Pick answers marked with O)|C1|C2|C3|C4|
 |------|---------------------------------------|--|--|--|--|
-|  01  | The bot must be controllable by the user’s remote as well  as bluetooth.| | | |
+|  01  | The bot must be controllable by the user’s remote .| | | |
 |   02 |The bot must be detachable.| | | |
-|   03 |GPS system in bot .| | | |
-|  04  |Bot must have alerting systems.| | | |
+| 03 |Bot must have alerting systems.| | | |  
+| 04 | Bot must travel up to 500 m.| | | | | |
 
 C1- Objective capture what the design should be
 
@@ -62,8 +61,7 @@ Pick the answers for functions from the table 1 and add them here.
 |------|-----------------------------------------------|--|--|--|--|--|
 |  01    | Bot must move forward.| | | | | | 
 |  02    |    Bot must move backward.| | | | | |
-|  03    |   Bot must travel upto 500 m.| | | | | |
-|  04    |  Bot must work outdoors and indoors.| | | | | | 
+|  03    | Bot must work outdoors and indoors.| | | | | |  
 
 
 Review Criteria for guides
