@@ -5,7 +5,7 @@ Rollno-1768
 | 01  |https://youtu.be/BImzhz3UmAc|F3 brackets are mechanical components which are used to mount the cable holder.AX-12 actuators are the servo actuators which is used to track the shaft position, load and voltage. It also let us control the speed and strength of motor.Gear motor which allows from an initial high speed to a low speed without affecting the mechanism. A gear motor is in charge of adjusting the Mechanical power of a system.|F3 brackets and plastic parts.| Gear motor and AX-12 actuators, battery.|
 | 02  |https://www.instructables.com/Rope-climbing-Robot-From-a-Broken-3D-Pen/|DC motor are used to convert electrical energy into Mechanical energy and they produce continuous angular rotation. Lithium polymer battery used for generation of high energy which are also chargeable .IC circuit are integrated circuit made up of electronic components helps in functioning the robot.| Screw, nut, bolt, 3D rechargeable pen .|DC motor, lithium polymer battery, mini circuit board, ic circuit|
 
+![ROPE WALKING BOT](https://i.pinimg.com/originals/20/18/e7/2018e7baff3a39485a4068a6395e3d4b.jpg)
 
-
-
+![3D PEN BASED ROPE WALKING BOT](https://i.ytimg.com/vi/sA_8UvxtyYw/maxresdefault.jpg)
 
