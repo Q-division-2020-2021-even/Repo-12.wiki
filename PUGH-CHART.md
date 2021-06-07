@@ -7,7 +7,10 @@ Task 1- Assign weights to the objectives
 |Portability|	4|		
 |Use of standard parts|	3|		
 |Cost|	5	|	
-		
+	
+
+
+	
 Task 2 : Write Pugh chart for the 4 alternative designs shown in figures						
 |Design Objectives| Weights|	Design 1|	Design 2|	Design 3|	Design 4|
 |-----------------|--------|------------|---------------|---------------|---------------|
@@ -19,6 +22,9 @@ Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 |Score(+)|	|	0|	29|	|	9|	
 |Score (-)|	|	13|	0	 | |	7|	
 |Total|		|-13|	29|	0|	2|	
+
+
+
 
 
 Task 3 : Justification for the scores given					
