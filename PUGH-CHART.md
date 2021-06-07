@@ -24,23 +24,23 @@ Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 Task 3 : Justification for the scores given					
 |Design No.|	Objective|	Score Allocated	|Justification for the Score	|
 |----------|-------------|----------------------|-------------------------------|
-| ||Safety	|-9|	While returning the spring may cause damage to the user.|		
-| ||Ease of Use|	0|	Its easily used by our legs|		
-| 1|Portability	|-4|	May the spring damage while carrying & also require space|		
+|1 |Safety	|-9|	While returning the spring may cause damage to the user.|		
+| |Ease of Use|	0|	Its easily used by our legs|		
+| |Portability	|-4|	May the spring damage while carrying & also require space|		
 | |Use of Standard Parts|	0|	Normal materials are used|		
 | |Cost|	0|	Cheap and best	|	
-| |Safety|	9|	Quite safe and kess amt of work neeeded|		
+| 2|Safety|	9|	Quite safe and kess amt of work neeeded|		
 | |Ease of Use|	7|	User friendly less maintanence		|
-|2|Portability|	8	|Easy to handle & carry , less space required|		
+| |Portability|	8	|Easy to handle & carry , less space required|		
 | |Use of Standard Parts|	0|	strong materials used	|	
 | |Cost|	5|	Normal materials are used|		
-| |Safety	|0|			
+| 3|Safety	|0|			
 | |Ease of Use|	0|			
-|3|Portability	|0|			
+||Portability	|0|			
 | |Use of Standard Parts|	0|			
 | |Cost	|0|			
-| |Safety|	0|	Harmless|		
+|4 |Safety|	0|	Harmless|		
 | |Ease of Use	|-7|	can be used easily|		
-|4|Portability	|4|	Less weight|		
+||Portability	|4|	Less weight|		
 | |Use of Standard Parts	|0	|Normal materials are used|		
 | |Cost|	5|	Cheap and best	|			
