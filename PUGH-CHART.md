@@ -1,7 +1,7 @@
         Team 12
 Task 1- Assign weights to the objectives				
-	|Objectives|	Weights	|
-        |----------|------------|	
+	|Objectives|Weights|
+        |----------|-------|	
 	|Safety|	9|		
 	|Ease of use|	7|		
 	|Portability|	4|		
