@@ -66,7 +66,9 @@ Activity 4 Which means have you used in the concept?
 |Move backward	|DC motor	|Gear motor	|Stepper motor	|Actuators|
 |Constant speed	|Acutators	|Servo motor	|DC motor	|PMDC|
 |Holding the rope	|Small Rubber tyers	|Hoocked arms	|Robotic arm(F3 brackets)	|Metal rod|
-|Movement control	|Ardunio	|Microcontroller	|Relays	|Two wavr relay module|
+|Movement control	|Ardunio	|Microcontroller	|Relays	|Two wave relay module|
 |Sensing the obstructions	|Proximity sensor	|Ultrasonic sensor	|Infrared sensors	|Photoelectric sensors|
 				
+
+
 				
