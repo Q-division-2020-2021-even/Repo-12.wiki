@@ -71,4 +71,4 @@ Activity 4 Which means have you used in the concept?
 				
 
 
-				
+![CONCEPT DESIGN](https://github.com/Q-division-2020-2021-even/Repo-12/blob/main/WhatsApp%20Image%202021-06-13%20at%209.52.45%20PM.jpeg)				
