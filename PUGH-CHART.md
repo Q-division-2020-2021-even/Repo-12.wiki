@@ -15,7 +15,7 @@ Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 |Design Objectives| Weights|	Design 1|	Design 2|	Design 3|	Design 4|
 |-----------------|--------|------------|---------------|---------------|---------------|
 |Safety|	9	|  -	| +	|Datum|	0|	
-|Ease of use	7|	0|	+|	Datum|	 -|	
+|Ease of use	|7|	0|	+|	Datum|	 -|	
 |Portability|	4|	 -|	 ++|	Datum|	+|	
 |Use of standard parts|	3|	0|	0|	Datum|	0|	
 |Cost|	5	|0 |	   +	|Datum|	+|	
