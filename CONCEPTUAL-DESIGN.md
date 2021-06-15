@@ -37,18 +37,18 @@ ACTIVITY 02: Function tree
 
 Activity 3: Morphological Chart
 
-|Subfunctions|	Means 1|Means 2|Means 3|Means 4|
-|------------|---------|-------|-------|-------|
-|Walking on the rope|	Step by step|	Rolling motion|	Slider| |	
+|Subfunctions|	Means 1|Means 2|Means 3|
+|------------|---------|-------|-------|
+|Walking on the rope|	Step by step|	Rolling motion|	Slider| 	
 |Indication	|LED	|LCD screen|	Buzzer	|
-|Sound facility	|Speaker|	Buzzer|	Vibration| |	
-|Carrier for load|	Hooks|	Metal linkers|	Clamps| |	
-|Move forward |	Gear motor |	Stepper motor |	DC motor |	Actuators |
- |Move backward |	DC motor |	Gear motor |	Stepper motor |	Actuators |
- |Constant speed	 |DC motor |	Servo motor	 |Acutators	 |PMDC |
- |Holding the rope	 |Robotic arm(F3 brackets)	 |Small Rubber tyers	 |Hoocked arms	 |Metal rod |
+|Sound facility	|Speaker|	Buzzer|	Vibration| 
+|Carrier for load|	Hooks|	Metal linkers|	Clamps| 	
+|Move forward |	Gear motor |	Stepper motor |	DC motor |
+ |Move backward |	DC motor |	Gear motor |	Stepper motor |	
+ |Constant speed	 |DC motor |	Servo motor	 |Acutators	 |
+ |Holding the rope	 |Robotic arm(F3 brackets)	 |Small Rubber tyers	 |Hoocked arms	 |
  |Movement control	 |Microcontroller |	Ardunio	|Relays	 |Two way relay module |   
- |Sensing the obstructions |	Infrared sensors |	Proximity sensor |	Ultrasonic sensor| photo electric sensor |
+ |Sensing the obstructions |	Infrared sensors |	Proximity sensor |	Ultrasonic sensor| 
 
 
 
@@ -56,8 +56,8 @@ Activity 3: Morphological Chart
 
 
 Activity 4 Which means have you used in the concept?
-|Subfunctions|	concept 1|concept 2|concept 3|concept 4|
-|------------|-----------|---------|---------|---------|
+|Subfunctions|	concept 1|concept 2|concept 3|
+|------------|-----------|---------|---------|
 |Walking on the rope| Step by step|	Slider	|Rolling motion	|
 |Indication	|LCD |screen	|LED	|Buzzer	|
 |Sound facility	|Vibration	|Buzzer	|Speaker	|
