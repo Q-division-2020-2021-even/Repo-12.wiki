@@ -3,6 +3,7 @@ Final circuit diagram
 
 Bill Of Materials 
 
-||sl.no||Part name||Material||Description||Quantity required||
-|| 1   || DC motor||        || 30rpm,12V || 2||
-||2    ||
+|sl.no|Part name|Material|Description|Quantity required|
+|-----|---------|--------|-----------|-----------------|
+| 1   | DC motor|       | 30rpm,12V | 2|
+|2    |
