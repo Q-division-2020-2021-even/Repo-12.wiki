@@ -21,5 +21,12 @@ Bill Of Materials
 
 |sl.no|Part name|Material|Description|Quantity required|
 |-----|---------|--------|-----------|-----------------|
-| 1   | DC motor|       | 30rpm,12V | 2|
-|2    |
+| 1   | DC motor|       | 30rpm,12V |1|
+|2    | Spur gear 1|Acrylic|Teeth-20,facewidth 50 mm.|3|
+|3  | Spur gear 2|Acrylic|Teeth-40,facewidth 5o mm|2|
+|4|Shaft|Steel|30*150mm|4|
+|5|Shaft 2|Steel|100*400|2|
+|6|Body| Acrylic|400*700|1|
+|7|Arm|Metal|45*350|4|
+|8|Side plate|Acrylic|145*400|2|
+|9|Base plate|Acrylic|145*100|1|
